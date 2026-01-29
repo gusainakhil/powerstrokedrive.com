@@ -8,7 +8,7 @@ if(isset($_SESSION['admin_logged_in']) && $_SESSION['admin_logged_in'] === true)
 
 // Admin credentials - in a real application, use a database and hashed passwords
 $admin_username = "admin";
-$admin_password = "powerstroke2025"; // Change this to a secure password
+$admin_password = "123456"; // Change this to a secure password
 
 $error = "";
 
